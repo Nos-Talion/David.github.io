@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://David.github.io/sitemap.xml
