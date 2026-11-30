@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://David.github.io/sitemap.xml
+Sitemap: https://nos-talion.github.io/David.github.io/sitemap.xml
