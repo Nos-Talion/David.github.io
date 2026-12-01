@@ -8,7 +8,7 @@ profile:
   align: right
   image: Xixin.jpg
   image_circular: false
-   more_info: >
+  more_info: >
     <div style="display:flex; justify-content:center; align-items:center; gap:16px; margin-top:18px; flex-wrap:wrap; font-size:1.8rem;">
       <a href="https://scholar.google.com/citations?user=5SF7W8IAAAAJ" title="Google Scholar" target="_blank" rel="noopener noreferrer" style="color:var(--global-text-color);">
         <i class="ai ai-google-scholar"></i>
@@ -28,7 +28,7 @@ profile:
     </div>
 
 selected_papers: false
-social: true
+social: false
 
 announcements:
   enabled: false
