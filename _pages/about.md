@@ -4,28 +4,25 @@ title: about
 permalink: /
 subtitle: <a href="http://www.hfr.iis.u-tokyo.ac.jp/index-j.html">Yamakawa Lab</a> | <a href="mailto:YOUR_EMAIL">zhaoxixin@g.ecc.u-tokyo.ac.jp</a>
 
+
 profile:
   align: right
   image: Xixin.jpg
   image_circular: false
-  more_info: >
-    <div style="display:flex; justify-content:center; align-items:center; gap:16px; margin-top:18px; flex-wrap:wrap; font-size:1.8rem;">
-      <a href="https://scholar.google.com/citations?user=5SF7W8IAAAAJ" title="Google Scholar" target="_blank" rel="noopener noreferrer" style="color:var(--global-text-color);">
-        <i class="ai ai-google-scholar"></i>
-      </a>
-      <a href="https://github.com/Nos-Talion" title="GitHub" target="_blank" rel="noopener noreferrer" style="color:var(--global-text-color);">
-        <i class="fa-brands fa-github"></i>
-      </a>
-      <a href="https://www.linkedin.com/in/xixin-zhao-28b318234/" title="LinkedIn" target="_blank" rel="noopener noreferrer" style="color:var(--global-text-color);">
-        <i class="fa-brands fa-linkedin"></i>
-      </a>
-      <a href="mailto:zhaoxixin@g.ecc.u-tokyo.ac.jp" title="Email" style="color:var(--global-text-color);">
-        <i class="fa-solid fa-envelope"></i>
-      </a>
-      <a href="https://orcid.org/0009-0004-1102-1517" title="ORCID" target="_blank" rel="noopener noreferrer" style="color:var(--global-text-color);">
-        <i class="ai ai-orcid"></i>
-      </a>
+  more_info: |
+    <div class="social" style="text-align: center; margin-top: 15px;">
+      <div class="contact-icons" style="font-size: 1.6rem;">
+        <a href="https://scholar.google.com/citations?user=5SF7W8IAAAAJ" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+        <a href="https://github.com/Nos-Talion" title="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/xixin-zhao-28b318234/" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="mailto:zhaoxixin@g.ecc.u-tokyo.ac.jp" title="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://orcid.org/0009-0004-1102-1517" title="ORCID"><i class="ai ai-orcid"></i></a>
+      </div>
     </div>
+
+selected_papers: false
+social: false
+
 
 selected_papers: false
 social: false
