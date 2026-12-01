@@ -2,33 +2,36 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: <a href="http://www.hfr.iis.u-tokyo.ac.jp/index-j.html">Yamakawa Lab</a> | <a href="mailto:YOUR_EMAIL">zhaoxixin@g.ecc.u-tokyo.ac.jp</a>
 
 profile:
   align: right
   image: Xixin.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+  image_circular: false
+  more_info:
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: false
+social: true
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false
+  scrollable: true
+  limit: 5
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
+  scrollable: true
+  limit: 3
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+Hi! I'm a first-year Ph.D. student at the [Yamakawa Lab](http://www.hfr.iis.u-tokyo.ac.jp/index-j.html) at The University of Tokyo, advised by [Prof. Yuji Yamakawa](http://www.hfr.iis.u-tokyo.ac.jp/members/yamakawa/index-j.html). I also work closely with [Mr. Song Jiayu](https://mario0716.github.io/).
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+My research interests lie at the intersection of **mathematics, dynamical systems, generative models, and robotic manipulation**. My research vision is to understand the fundamental principles governing learning, generation, and physical interaction, and to develop mathematically grounded algorithms that connect learning and control in physical systems.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+I am particularly interested in the **geometry and dynamics of learning and generative models**. I seek to understand how geometric structures, probability transport, and dynamical constraints shape learning and generation, drawing upon differential geometry, optimal transport, stochastic processes, and control theory.
+
+In robotics, my current research focuses on **dynamic and contact-rich manipulation**, particularly on geometric representations, contact dynamics, generative motion planning, and real-time control. I aim to leverage the intrinsic geometry and dynamics of physical systems to inform the design of learning and generative algorithms, while developing principled approaches to robotic manipulation in dynamic environments.
+
+Previously, I received my M.Sc. in Robotics from King's College London and my B.Eng. in Electrical Engineering and Automation from China.
+
+
