@@ -13,7 +13,6 @@ profile:
     <div class="social" style="text-align: center; margin-top: 15px;">
       <div class="contact-icons" style="font-size: 1.6rem;">
         <a href="https://scholar.google.com/citations?user=5SF7W8IAAAAJ" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
-        <a href="https://github.com/Nos-Talion" title="GitHub"><i class="fa-brands fa-github"></i></a>
         <a href="https://www.linkedin.com/in/xixin-zhao-28b318234/" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
         <a href="mailto:zhaoxixin@g.ecc.u-tokyo.ac.jp" title="Email"><i class="fa-solid fa-envelope"></i></a>
         <a href="https://orcid.org/0009-0004-1102-1517" title="ORCID"><i class="ai ai-orcid"></i></a>
