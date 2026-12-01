@@ -6,8 +6,7 @@ title: XIXIN ZHAO # the website title (if blank, full name will be used instead)
 first_name: Xixin
 middle_name: 
 last_name: Zhao
-contact_note: >
-  You can even add a little note about which of these is the best way to reach you.
+contact_note: 
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Personal academic website of Xixin Zhao,
   PhD student at the University of Tokyo.
